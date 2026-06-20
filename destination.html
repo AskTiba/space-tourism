@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./starter-code/assets/favicon-32x32.png">
+  <title>Space Tourism — Destination</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navigation.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="destination-page">
+  <header class="primary-header">
+    <a href="index.html">
+      <img src="./starter-code/assets/shared/logo.svg" alt="Space Tourism logo" class="logo">
+    </a>
+    <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav id="primary-navigation" class="primary-navigation" data-visible="false">
+      <a href="index.html"><span>00</span>Home</a>
+      <a href="destination.html" aria-current="page"><span>01</span>Destination</a>
+      <a href="crew.html"><span>02</span>Crew</a>
+      <a href="technology.html"><span>03</span>Technology</a>
+    </nav>
+  </header>
+  <main class="destination-content">
+    <h2 class="page-number"><span>01</span>Pick your destination</h2>
+    <img src="./starter-code/assets/destination/image-moon.png" alt="" class="destination-image" id="destination-image">
+    <div class="destination-tabs" role="tablist" aria-label="Destination list">
+      <button class="destination-tab" role="tab" aria-selected="true" data-destination="0">Moon</button>
+      <button class="destination-tab" role="tab" aria-selected="false" data-destination="1">Mars</button>
+      <button class="destination-tab" role="tab" aria-selected="false" data-destination="2">Europa</button>
+      <button class="destination-tab" role="tab" aria-selected="false" data-destination="3">Titan</button>
+    </div>
+    <div class="destination-info" role="tabpanel">
+      <h1 class="destination-name" id="destination-name">Moon</h1>
+      <p class="destination-description" id="destination-description">See our planet as you've never seen it before. A perfect relaxing trip away to help regain perspective and come back refreshed. While you're there, take in some history by visiting the Luna 2 and Apollo 11 landing sites.</p>
+      <div class="destination-stats">
+        <div>
+          <p class="destination-stat-label">Avg. distance</p>
+          <p class="destination-stat-value" id="destination-distance">384,400 km</p>
+        </div>
+        <div>
+          <p class="destination-stat-label">Est. travel time</p>
+          <p class="destination-stat-value" id="destination-travel">3 days</p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/destination.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
