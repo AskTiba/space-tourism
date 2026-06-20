@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400;700&family=Bellefair&display=swap');
+
+:root {
+  /* Colors */
+  --color-dark: #0B0D17;
+  --color-light: #D0D6F9;
+  --color-white: #FFFFFF;
+  --color-dark-hover: rgba(255, 255, 255, 0.1);
+
+  /* Typography */
+  --font-heading: 'Bellefair', serif;
+  --font-subheading: 'Barlow Condensed', sans-serif;
+  --font-body: 'Barlow', sans-serif;
+
+  --fs-heading-1: clamp(80px, 15vw, 150px);
+  --fs-heading-2: 100px;
+  --fs-heading-3: 56px;
+  --fs-heading-4: 32px;
+  --fs-heading-5: 28px;
+  --fs-subheading-1: 28px;
+  --fs-subheading-2: 14px;
+  --fs-body: 18px;
+  --fs-nav: 16px;
+
+  --letter-spacing-nav: 2.7px;
+  --letter-spacing-subheading: 4.75px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  /* Breakpoints */
+  --bp-mobile: 320px;
+  --bp-tablet: 600px;
+  --bp-desktop: 1024px;
+}
