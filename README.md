@@ -61,7 +61,7 @@ I plan to deepen my understanding of accessibility patterns for tabbed interface
 
 ### AI Collaboration
 
-I used Claude (via the opencode CLI tool) as a development partner on this project. The AI was configured with a structured workflow protocol (skills-4.0) that enforced commit discipline: decompose work into verifiable units, implement one unit at a time, verify, commit, then proceed. This helped maintain clean git history and prevented the common pitfall of committing large, unstructured changes at the end. The AI also assisted with CSS architecture decisions, accessibility audits, and code review before presenting changes.
+I used DeepSeek V4 Flash via the opencode CLI tool as my AI development partner. The project ships with an AGENTS.md file that defines how the AI should behave, and the AI followed those instructions throughout: discussing trade-offs, suggesting multiple approaches, and letting me make the final call on architectural decisions. We paired this with a structured workflow protocol (skills-4.0) that enforced commit discipline — decompose work into verifiable units, implement one at a time, verify, commit, then proceed. This kept the git history clean and prevented large, unstructured commits at the end. The AI also assisted with CSS architecture, responsive layout decisions, accessibility audits, and code review before presenting changes.
 
 ## Author
 
